@@ -2,7 +2,7 @@
 
 A deep learning web app that identifies the type of a flower from an image. A Convolutional Neural Network (CNN) built with TensorFlow/Keras is served through a simple Streamlit interface.
 
-**Live demo:** _add your Streamlit app link here_
+**Live demo:** [Open the Flower Classifier app](https://flower-classifier-cnn-app-jvhagtlkxbrfktogaqq9ba.streamlit.app/)
 
 ## Overview
 
